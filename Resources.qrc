@@ -1,0 +1,31 @@
+<RCC>
+    <qresource prefix="/Images">
+        <file>Images/BackgrondBase.jpg</file>
+        <file>Images/BackgroundFinal.png</file>
+        <file>Images/BackgroundLevelUp.jpg</file>
+        <file>Images/boxing.png</file>
+        <file>Images/boxingglove.png</file>
+        <file>Images/FatFistBam.png</file>
+        <file>Images/FatFistBoom.png</file>
+        <file>Images/FatFistBoom2.png</file>
+        <file>Images/FatFistBoom3.png</file>
+        <file>Images/FatFistLogo.png</file>
+        <file>Images/FatFistPoster.png</file>
+        <file>Images/feather.png</file>
+        <file>Images/fist.png</file>
+        <file>Images/rolling-pin.png</file>
+        <file>CompanyLogo.png</file>
+    </qresource>
+    <qresource prefix="/Sounds">
+        <file>Sounds/BackgroundMusic.mp3</file>
+        <file>Sounds/BackgroundMusic2.mp3</file>
+        <file>Sounds/BackgroundMusic3.mp3</file>
+        <file>Sounds/evilLaugh.mp3</file>
+        <file>Sounds/fistPunch.mp3</file>
+        <file>Sounds/merryChristmas.mp3</file>
+        <file>Sounds/oh-yeaaaah.mp3</file>
+        <file>Sounds/punch.mp3</file>
+        <file>Sounds/wetFart.mp3</file>
+        <file>Sounds/fart.mp3</file>
+    </qresource>
+</RCC>
